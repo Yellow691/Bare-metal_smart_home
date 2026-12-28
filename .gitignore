@@ -1,0 +1,31 @@
+# 嵌套的旧版 LoRa_Send 副本（与同级 LoRa_Send 重复，仅本机保留）
+/LoRa_Recv_mqtt/LoRa_Send/
+
+# Keil MDK 编译输出与临时文件
+**/MDK-ARM/HW1/
+**/MDK-ARM/*.uvguix.*
+**/MDK-ARM/JLinkLog.txt
+**/MDK-ARM/JLinkSettings.ini
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.map
+*.lst
+*.lnp
+*.dep
+*.sct
+*.htm
+*.build_log.htm
+*.bak
+*.iex
+*.tra
+*.plg
+*.fed
+
+# 系统与编辑器
+Thumbs.db
+.DS_Store
+.vscode/
+.trae/
